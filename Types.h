@@ -64,7 +64,7 @@ namespace Rules {
     const int    MIN_WITHDRAW             = 50;
     const int    MAX_WITHDRAW             = 5000;
     const int    WITHDRAW_MULTIPLE        = 50;
-    const int    DAILY_WITHDRAW_LIMIT     = 10000;
+    const int    DAILY_WITHDRAW_LIMIT     = 100000;
     const int    FREE_WITHDRAWALS_PER_DAY = 3;
     const double EXTRA_WITHDRAWAL_FEE     = 5.0;
 
