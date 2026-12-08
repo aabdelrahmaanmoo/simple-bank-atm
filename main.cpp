@@ -260,7 +260,7 @@ int main() {
     openAccount(bank, "Sara Mohamed", AccountType::Current,  8000, "7351", n);
 
     while (true) {
-        cout << "\n===== SIMPLE BANK ATM =====\n1.Customer 2.Admin 3.Exit\n";
+        cout << "\n===== WELCOME TO SIMPLE BANK ATM =====\n1.Customer 2.Admin 3.Exit\n";
         MainOption option = static_cast<MainOption>(readInt("Choice: "));
 
         switch (option) {
